@@ -1,0 +1,140 @@
+.checkout-page {
+    min-height: 100vh;
+  }
+  
+  .checkout-empty {
+    text-align: center;
+    padding: 100px 20px;
+    color: #6b7280;
+  }
+  
+  .checkout-empty-icon {
+    font-size: 80px;
+    margin-bottom: 24px;
+    opacity: 0.5;
+  }
+  
+  .checkout-empty h2 {
+    font-size: 28px;
+    color: #374151;
+    margin-bottom: 16px;
+  }
+  
+  .checkout-empty p {
+    font-size: 16px;
+    margin-bottom: 32px;
+    max-width: 400px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+  
+  .checkout-content {
+    display: grid;
+    grid-template-columns: 1fr 400px;
+    gap: 40px;
+    margin-bottom: 40px;
+  }
+  
+  .checkout-sidebar {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+  }
+  
+  .order-items-preview {
+    background: white;
+    border-radius: 12px;
+    padding: 20px;
+    border: 1px solid #e5e7eb;
+  }
+  
+  .order-items-preview h3 {
+    font-size: 18px;
+    font-weight: 600;
+    color: #1f2937;
+    margin-bottom: 16px;
+  }
+  
+  .items-list {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+  
+  .item-preview {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 8px 0;
+    border-bottom: 1px solid #f3f4f6;
+  }
+  
+  .item-preview:last-child {
+    border-bottom: none;
+  }
+  
+  .item-image {
+    width: 40px;
+    height: 40px;
+    background: #f3f4f6;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 20px;
+    flex-shrink: 0;
+  }
+  
+  .item-info {
+    flex: 1;
+  }
+  
+  .item-name {
+    font-size: 14px;
+    font-weight: 600;
+    color: #1f2937;
+    line-height: 1.3;
+  }
+  
+  .item-quantity {
+    font-size: 12px;
+    color: #6b7280;
+  }
+  
+  .item-total {
+    font-size: 14px;
+    font-weight: 600;
+    color: #059669;
+  }
+  
+  /* Responsive Design */
+  @media (max-width: 1024px) {
+    .checkout-content {
+      grid-template-columns: 1fr 350px;
+      gap: 30px;
+    }
+  }
+  
+  @media (max-width: 768px) {
+    .checkout-content {
+      grid-template-columns: 1fr;
+      gap: 20px;
+    }
+  
+    .checkout-sidebar {
+      order: -1;
+    }
+  
+    .checkout-empty {
+      padding: 60px 20px;
+    }
+  
+    .checkout-empty-icon {
+      font-size: 60px;
+    }
+  
+    .checkout-empty h2 {
+      font-size: 24px;
+    }
+  }
+  

@@ -1,0 +1,228 @@
+.cart-item {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    padding: 20px;
+    border-bottom: 1px solid #e5e7eb;
+    background: white;
+    transition: background-color 0.3s ease;
+  }
+  
+  .cart-item:hover {
+    background-color: #f9fafb;
+  }
+  
+  .cart-item:last-child {
+    border-bottom: none;
+  }
+  
+  .cart-item-image {
+    width: 80px;
+    height: 80px;
+    background: linear-gradient(135deg, #f8fafc 0%, #e2e8f0 100%);
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    border: 1px solid #e5e7eb;
+  }
+  
+  .product-emoji {
+    font-size: 32px;
+    filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.1));
+  }
+  
+  .cart-item-info {
+    flex: 1;
+    min-width: 0;
+  }
+  
+  .cart-item-name {
+    font-size: 18px;
+    font-weight: 600;
+    color: #1f2937;
+    margin-bottom: 4px;
+    line-height: 1.4;
+  }
+  
+  .cart-item-description {
+    color: #6b7280;
+    font-size: 14px;
+    margin-bottom: 8px;
+    line-height: 1.5;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+  }
+  
+  .cart-item-price {
+    color: #059669;
+    font-weight: 600;
+    font-size: 16px;
+    margin-bottom: 4px;
+  }
+  
+  .cart-item-category {
+    color: #6b7280;
+    font-size: 12px;
+    font-weight: 500;
+  }
+  
+  .cart-item-controls {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    flex-shrink: 0;
+  }
+  
+  .quantity-controls {
+    display: flex;
+    align-items: center;
+    border: 2px solid #e5e7eb;
+    border-radius: 8px;
+    overflow: hidden;
+    background: white;
+  }
+  
+  .quantity-btn {
+    background: none;
+    border: none;
+    padding: 8px 12px;
+    cursor: pointer;
+    color: #4b5563;
+    font-weight: 600;
+    font-size: 16px;
+    transition: all 0.2s ease;
+    min-width: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  
+  .quantity-btn:hover:not(:disabled) {
+    background-color: #f3f4f6;
+    color: #1f2937;
+  }
+  
+  .quantity-btn:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+  }
+  
+  .quantity-display {
+    padding: 8px 16px;
+    border-left: 1px solid #e5e7eb;
+    border-right: 1px solid #e5e7eb;
+    min-width: 60px;
+    text-align: center;
+    font-weight: 600;
+    color: #1f2937;
+    background: #f9fafb;
+  }
+  
+  .cart-item-subtotal {
+    font-size: 18px;
+    font-weight: 700;
+    color: #059669;
+    min-width: 80px;
+    text-align: right;
+  }
+  
+  .remove-btn {
+    background: none;
+    border: none;
+    padding: 8px;
+    cursor: pointer;
+    border-radius: 6px;
+    transition: all 0.2s ease;
+    font-size: 18px;
+  }
+  
+  .remove-btn:hover {
+    background-color: #fee2e2;
+    transform: scale(1.1);
+  }
+  
+  .stock-warning {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    background-color: #fef3c7;
+    color: #92400e;
+    padding: 4px 8px;
+    font-size: 12px;
+    font-weight: 600;
+    text-align: center;
+    border-radius: 0 0 8px 8px;
+  }
+  
+  /* Responsive Design */
+  @media (max-width: 768px) {
+    .cart-item {
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 12px;
+      padding: 16px;
+    }
+  
+    .cart-item-image {
+      align-self: center;
+      width: 60px;
+      height: 60px;
+    }
+  
+    .product-emoji {
+      font-size: 24px;
+    }
+  
+    .cart-item-info {
+      width: 100%;
+      text-align: center;
+    }
+  
+    .cart-item-controls {
+      width: 100%;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+  
+    .quantity-controls {
+      order: 1;
+    }
+  
+    .cart-item-subtotal {
+      order: 2;
+      font-size: 20px;
+    }
+  
+    .remove-btn {
+      order: 3;
+      align-self: center;
+    }
+  }
+  
+  @media (max-width: 480px) {
+    .cart-item {
+      padding: 12px;
+    }
+  
+    .cart-item-name {
+      font-size: 16px;
+    }
+  
+    .cart-item-controls {
+      flex-direction: column;
+      align-items: center;
+    }
+  
+    .quantity-controls,
+    .cart-item-subtotal,
+    .remove-btn {
+      order: unset;
+    }
+  }
+  

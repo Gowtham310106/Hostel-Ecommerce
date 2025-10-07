@@ -1,0 +1,201 @@
+.payment-processing {
+    text-align: center;
+    padding: 60px 20px;
+    background: white;
+    border-radius: 12px;
+    border: 1px solid #e5e7eb;
+  }
+  
+  .payment-processing p {
+    color: #6b7280;
+    margin-top: 16px;
+    font-size: 14px;
+  }
+  
+  .payment-options {
+    background: white;
+    border-radius: 12px;
+    padding: 24px;
+    border: 1px solid #e5e7eb;
+  }
+  
+  .payment-header {
+    text-align: center;
+    margin-bottom: 24px;
+    padding-bottom: 16px;
+    border-bottom: 1px solid #e5e7eb;
+  }
+  
+  .payment-header h3 {
+    font-size: 20px;
+    font-weight: 700;
+    color: #1f2937;
+    margin-bottom: 8px;
+  }
+  
+  .payment-total {
+    font-size: 24px;
+    font-weight: 700;
+    color: #059669;
+  }
+  
+  .payment-methods-list {
+    margin-bottom: 24px;
+  }
+  
+  .payment-option {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px;
+    border: 2px solid #e5e7eb;
+    border-radius: 12px;
+    margin-bottom: 16px;
+    transition: all 0.3s ease;
+  }
+  
+  .payment-option:last-child {
+    margin-bottom: 0;
+  }
+  
+  .payment-option:hover {
+    border-color: #3b82f6;
+    background-color: #f8fafc;
+  }
+  
+  .payment-option-content {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    flex: 1;
+  }
+  
+  .payment-option-icon {
+    font-size: 24px;
+    width: 40px;
+    text-align: center;
+  }
+  
+  .payment-option-info {
+    flex: 1;
+  }
+  
+  .payment-option-name {
+    font-size: 16px;
+    font-weight: 600;
+    color: #1f2937;
+    margin-bottom: 4px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  
+  .recommended-badge {
+    background-color: #10b981;
+    color: white;
+    font-size: 10px;
+    font-weight: 700;
+    padding: 2px 6px;
+    border-radius: 4px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+  }
+  
+  .payment-option-description {
+    color: #6b7280;
+    font-size: 14px;
+    line-height: 1.4;
+  }
+  
+  .payment-security {
+    background-color: #f9fafb;
+    border-radius: 8px;
+    padding: 16px;
+    border: 1px solid #e5e7eb;
+  }
+  
+  .security-badges {
+    display: flex;
+    justify-content: center;
+    gap: 16px;
+    margin-bottom: 12px;
+    flex-wrap: wrap;
+  }
+  
+  .security-badge {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    font-size: 12px;
+    font-weight: 600;
+    color: #059669;
+  }
+  
+  .security-icon {
+    font-size: 14px;
+  }
+  
+  .security-note {
+    text-align: center;
+    color: #6b7280;
+    font-size: 12px;
+    margin: 0;
+    line-height: 1.4;
+  }
+  
+  /* Responsive Design */
+  @media (max-width: 768px) {
+    .payment-options {
+      padding: 20px;
+    }
+  
+    .payment-header h3 {
+      font-size: 18px;
+    }
+  
+    .payment-total {
+      font-size: 20px;
+    }
+  
+    .payment-option {
+      flex-direction: column;
+      gap: 16px;
+      text-align: center;
+    }
+  
+    .payment-option-content {
+      flex-direction: column;
+      text-align: center;
+      gap: 12px;
+    }
+  
+    .payment-option-icon {
+      font-size: 32px;
+    }
+  
+    .security-badges {
+      flex-direction: column;
+      align-items: center;
+      gap: 8px;
+    }
+  }
+  
+  @media (max-width: 480px) {
+    .payment-options {
+      padding: 16px;
+      border-radius: 8px;
+    }
+  
+    .payment-option {
+      padding: 16px;
+    }
+  
+    .payment-option-name {
+      font-size: 14px;
+    }
+  
+    .payment-option-description {
+      font-size: 13px;
+    }
+  }
+  

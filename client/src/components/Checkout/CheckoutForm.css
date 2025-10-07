@@ -1,0 +1,152 @@
+.checkout-form {
+    background: white;
+    border-radius: 12px;
+    padding: 24px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    border: 1px solid #e5e7eb;
+  }
+  
+  .checkout-form h2 {
+    font-size: 24px;
+    font-weight: 700;
+    color: #1f2937;
+    margin-bottom: 24px;
+    text-align: center;
+  }
+  
+  .form-section {
+    margin-bottom: 32px;
+    padding-bottom: 24px;
+    border-bottom: 1px solid #e5e7eb;
+  }
+  
+  .form-section:last-child {
+    border-bottom: none;
+    margin-bottom: 0;
+    padding-bottom: 0;
+  }
+  
+  .form-section h3 {
+    font-size: 18px;
+    font-weight: 600;
+    color: #1f2937;
+    margin-bottom: 16px;
+  }
+  
+  .block-info {
+    margin-top: 8px;
+  }
+  
+  .block-badge {
+    display: inline-block;
+    padding: 4px 8px;
+    border-radius: 6px;
+    font-size: 12px;
+    font-weight: 600;
+    border: 1px solid currentColor;
+  }
+  
+  .payment-methods {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 12px;
+  }
+  
+  .payment-method {
+    display: block;
+    cursor: pointer;
+    border: 2px solid #e5e7eb;
+    border-radius: 8px;
+    padding: 16px;
+    transition: all 0.3s ease;
+    background: white;
+  }
+  
+  .payment-method:hover {
+    border-color: #3b82f6;
+    background-color: #f8fafc;
+  }
+  
+  .payment-method input[type="radio"] {
+    display: none;
+  }
+  
+  .payment-method input[type="radio"]:checked + .payment-method-content {
+    color: #3b82f6;
+  }
+  
+  .payment-method:has(input[type="radio"]:checked) {
+    border-color: #3b82f6;
+    background-color: #eff6ff;
+  }
+  
+  .payment-method-content {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    transition: color 0.3s ease;
+  }
+  
+  .payment-icon {
+    font-size: 20px;
+  }
+  
+  .payment-label {
+    font-weight: 500;
+    font-size: 14px;
+  }
+  
+  .btn-lg {
+    padding: 16px 24px;
+    font-size: 16px;
+    font-weight: 600;
+  }
+  
+  /* Responsive Design */
+  @media (max-width: 768px) {
+    .checkout-form {
+      padding: 20px;
+    }
+  
+    .checkout-form h2 {
+      font-size: 20px;
+    }
+  
+    .form-section h3 {
+      font-size: 16px;
+    }
+  
+    .payment-methods {
+      grid-template-columns: 1fr;
+    }
+  
+    .payment-method {
+      padding: 12px;
+    }
+  
+    .payment-icon {
+      font-size: 18px;
+    }
+  
+    .payment-label {
+      font-size: 13px;
+    }
+  }
+  
+  @media (max-width: 480px) {
+    .checkout-form {
+      padding: 16px;
+      border-radius: 8px;
+    }
+  
+    .form-section {
+      margin-bottom: 24px;
+      padding-bottom: 16px;
+    }
+  
+    .btn-lg {
+      padding: 14px 20px;
+      font-size: 14px;
+    }
+  }
+  
